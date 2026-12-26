@@ -250,6 +250,20 @@ img {
   transform: translateY(-3px);
 }
 
+.store-badge {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.store-badge img {
+  width: auto;
+  height: 52px;
+}
+
+.site-footer .store-badge {
+  margin-top: 18px;
+}
+
 .hero-chips {
   display: flex;
   flex-wrap: wrap;
